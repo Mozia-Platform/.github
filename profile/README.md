@@ -1,6 +1,6 @@
 # Mozia Platform
 
-**Open-source Backend Platform (MBaaS)** — Self-hosted Firebase alternative with realtime APIs, developer debugging tools, and built-in observability.
+**Open-source Backend Platform (MBaaS)** — Self-hosted backend platform with developer debugging tools and queryable APIs.
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 
@@ -8,7 +8,9 @@
 
 ## What is Mozia?
 
-Mozia is a **fully functional** open-source backend platform that provides everything you need to build modern applications — databases, realtime subscriptions, cloud functions, push notifications, file storage, and role-based access control — all with a single self-hosted deployment.
+Mozia is an open-source backend platform for building modern applications with databases, auth, file storage, cloud code, and LiveQuery-style subscriptions.
+
+Current status: alpha, self-hostable, and actively improving.
 
 **Comparable to:** Firebase, Supabase, Parse Server, Appwrite
 
@@ -22,7 +24,7 @@ Mozia is a **fully functional** open-source backend platform that provides every
 |---------|-------------|
 | **Dynamic Collections** | JSONB storage, schema validation, indexed fields |
 | **Parse-style Query Engine** | `$eq`, `$gt`, `$in`, `$regex`, `$exists` and more |
-| **Realtime** | LiveQuery subscriptions via WebSocket (Reverb/Pusher) |
+| **Realtime** | LiveQuery-style subscriptions with optional websocket delivery |
 | **Cloud Functions** | Invoke server-side logic; beforeSave, afterSave, beforeDelete, afterDelete hooks |
 | **Push Notifications** | FCM and APNS support |
 | **File Storage** | ACL-aware upload, URL generation, deletion |
@@ -98,7 +100,7 @@ Realtime System
 WebSocket Clients
 ```
 
-**Stack:** Laravel (PHP), React, PostgreSQL, Redis, Reverb, Queue Workers
+**Stack:** Laravel (PHP), React, PostgreSQL, Redis, Queue Workers
 
 ---
 
