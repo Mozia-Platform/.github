@@ -2,7 +2,7 @@
 
 **Open-source Backend Platform (MBaaS)** — Self-hosted backend platform with developer debugging tools and queryable APIs.
 
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
 
 ---
 
@@ -66,7 +66,7 @@ Mozia includes **8 developer tools** for debugging and observability:
 
 ## Documentation
 
-📚 **[Full Documentation](https://mozia-platform.github.io/mozia-docs/)**
+📚 **[Documentation](https://github.com/Mozia-Platform/mozia-docs)**
 
 - Quick Start
 - Concepts (Apps, Collections, Records, ACL, Realtime)
