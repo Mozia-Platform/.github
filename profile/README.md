@@ -54,7 +54,7 @@ Mozia includes **8 developer tools** for debugging and observability:
 
 | Repository | Description |
 |------------|-------------|
-| [mozia](https://github.com/Mozia-Platform/mozia) | Core backend platform (Laravel) |
+| [mozia-core](https://github.com/Mozia-Platform/mozia-core) | Core backend platform (Laravel) |
 | [mozia-js](https://github.com/Mozia-Platform/mozia-js) | JavaScript/TypeScript SDK |
 | [@mozia/react-native](https://github.com/Mozia-Platform/mozia-react-native) | React Native SDK |
 | [mozia-ios](https://github.com/Mozia-Platform/mozia-ios) | Swift SDK for iOS/macOS |
@@ -150,8 +150,8 @@ const unsubscribe = await mozia.livequery.subscribe(
 We welcome contributions! Whether you're fixing bugs, adding features, or improving documentation — every contribution helps.
 
 - [Code of Conduct](https://github.com/Mozia-Platform/.github/blob/main/CODE_OF_CONDUCT.md)
-- [Report a bug](https://github.com/Mozia-Platform/mozia/issues/new?template=bug_report.md)
-- [Request a feature](https://github.com/Mozia-Platform/mozia/issues/new?template=feature_request.md)
+- [Report a bug](https://github.com/Mozia-Platform/mozia-core/issues/new?template=bug_report.md)
+- [Request a feature](https://github.com/Mozia-Platform/mozia-core/issues/new?template=feature_request.md)
 
 ---
 
