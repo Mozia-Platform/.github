@@ -28,9 +28,10 @@ Add any other context, mockups, or examples about the feature request here.
 
 ## Affected Component(s)
 
-- [ ] Core platform (mozia)
+- [ ] Core platform (mozia-core)
 - [ ] JavaScript SDK (@mozia/js)
 - [ ] React Native SDK (@mozia/react-native)
+- [ ] Flutter SDK (mozia_flutter)
 - [ ] iOS SDK (mozia-ios)
 - [ ] Android SDK (mozia-android)
 - [ ] CLI (mozia-cli)
