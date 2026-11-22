@@ -59,8 +59,9 @@ representative at an online or offline event.
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the Mozia maintainers responsible for enforcement. All complaints
-will be reviewed and investigated promptly and fairly.
+reported to the Mozia maintainers responsible for enforcement at
+contact@imokhles.com. All complaints will be reviewed and investigated promptly
+and fairly.
 
 All Mozia maintainers are obligated to respect the privacy and security of the
 reporter of any incident.
