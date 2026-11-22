@@ -1,14 +1,38 @@
-# Mozia Platform
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mozia-wordmark-panel.png">
+    <img src="assets/mozia-wordmark.png" alt="Mozia" width="380">
+  </picture>
+</p>
 
-**Open-source Backend Platform (MBaaS)** — Self-hosted backend platform with developer debugging tools and queryable APIs.
+<p align="center">
+  <strong>Your Backend. Your Database. Your Hosting.</strong>
+</p>
 
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
+<p align="center">
+  Build freely. Deploy on your terms.
+</p>
+
+<p align="center">
+  <a href="https://www.apache.org/licenses/LICENSE-2.0"><img alt="Mozia Core is licensed Apache-2.0" src="https://img.shields.io/badge/Mozia%20Core-Apache%202.0-0157FB.svg"></a>
+</p>
 
 ---
 
 ## What is Mozia?
 
-Mozia is an open-source backend platform for building modern applications with databases, auth, file storage, cloud code, and LiveQuery-style subscriptions.
+Mozia is an open-source backend platform for building modern applications with databases,
+auth, file storage, cloud code, and LiveQuery-style subscriptions.
+
+**You run it.** Mozia Core is self-hosted: it connects to a PostgreSQL database you
+control and runs on infrastructure you choose. No hosted Mozia service is required to use
+it, and none is assumed. That is the point of the tagline — the backend, the database and
+the hosting are all yours.
+
+> **Release status.** Mozia has not had a public release yet. The repositories below are
+> private while that is prepared, so their links will not resolve for everyone. The REST
+> API is usable today with any HTTP client; most SDKs are not installable from a registry
+> yet. Documentation will be published alongside the first release.
 
 Current status: alpha, self-hostable, and actively improving.
 
@@ -66,7 +90,7 @@ Mozia includes **8 developer tools** for debugging and observability:
 
 ## Documentation
 
-📚 **[Full Documentation](https://mozia-platform.github.io/mozia-docs/)**
+📚 **[Documentation](https://github.com/Mozia-Platform/mozia-docs)**
 
 - Quick Start
 - Concepts (Apps, Collections, Records, ACL, Realtime)
@@ -106,9 +130,16 @@ WebSocket Clients
 
 ## Getting Started
 
+The REST API works today with any HTTP client. For JavaScript:
+
 ```bash
 npm install @mozia/js
 ```
+
+> This installs **0.2.0**, the current npm latest. The SDK source has moved on to 0.3.0,
+> which is not published yet, so the newest documented behaviour is not what you get from
+> the registry. The other SDKs — React Native, Flutter, Swift and Kotlin — are **not
+> published at all**.
 
 ```ts
 import { Mozia } from '@mozia/js';
