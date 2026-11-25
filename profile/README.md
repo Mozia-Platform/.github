@@ -30,10 +30,11 @@ control and runs on infrastructure you choose. There is no hosted Mozia service,
 is assumed. That is the point of the tagline — the backend, the database and
 the hosting are all yours.
 
-> **Release status.** Mozia has not had a public release yet. The repositories below are
-> private while that is prepared, so their links will not resolve for everyone. The REST
-> API is usable today with any HTTP client; most SDKs are not installable from a registry
-> yet. Documentation will be published alongside the first release.
+> **Release status.** Mozia Core **1.0.0** is tagged, and `@mozia/js` **0.3.0** and
+> `@mozia/react-native` **0.2.0** are on npm. The repositories below are private while the
+> public release is prepared, so their links will not resolve for everyone. The REST API is
+> usable with any HTTP client; the CLI 0.2.0, Flutter, iOS and Android SDKs are not
+> published yet. Documentation will be published alongside the public release.
 
 Mozia Core 1.0.0 runs on **PHP 8.2 or newer** and **PostgreSQL 16**, the engine it was
 qualified on. MySQL, MariaDB and SQLite are not supported in production.
@@ -93,9 +94,9 @@ a deployment enables them with `MOZIA_DEVTOOLS_ENABLED`.
 
 | Repository | Package | Description | Release state |
 |------------|---------|-------------|---------------|
-| [mozia-core](https://github.com/Mozia-Platform/mozia-core) | — | Core backend platform (Laravel) | 1.0.0 qualified; not yet tagged or public |
-| [mozia-js](https://github.com/Mozia-Platform/mozia-js) | `@mozia/js` | JavaScript/TypeScript SDK | 0.3.0 candidate; npm has 0.2.0 |
-| [mozia-react-native](https://github.com/Mozia-Platform/mozia-react-native) | `@mozia/react-native` | React Native SDK | 0.2.0 candidate; not on npm |
+| [mozia-core](https://github.com/Mozia-Platform/mozia-core) | — | Core backend platform (Laravel) | 1.0.0 tagged (`v1.0.0`); not yet public |
+| [mozia-js](https://github.com/Mozia-Platform/mozia-js) | `@mozia/js` | JavaScript/TypeScript SDK | 0.3.0 on npm |
+| [mozia-react-native](https://github.com/Mozia-Platform/mozia-react-native) | `@mozia/react-native` | React Native SDK | 0.2.0 on npm |
 | [mozia-flutter](https://github.com/Mozia-Platform/mozia-flutter) | `mozia_flutter` | Flutter / Dart SDK | 0.2.0 candidate; not on pub.dev |
 | [mozia-ios](https://github.com/Mozia-Platform/mozia-ios) | `Mozia` (SwiftPM) | Swift SDK for iOS/macOS | 0.2.0 candidate; no release tag |
 | [mozia-android](https://github.com/Mozia-Platform/mozia-android) | `mozia-android` | Kotlin SDK for Android | 0.2.0 candidate; not on Maven Central, coordinates provisional |
@@ -155,10 +156,9 @@ The REST API works today with any HTTP client. For JavaScript:
 npm install @mozia/js
 ```
 
-> This installs **0.2.0**, the current npm latest. The example below uses the 0.3.0
-> release candidate, which is not published yet, so the newest documented behaviour is not
-> what you get from the registry. The other SDKs — React Native, Flutter, Swift and
-> Kotlin — are **not published at all**.
+> This installs **0.3.0**, the version the example below uses. For React Native,
+> `npm install @mozia/react-native` installs **0.2.0**. The CLI is on npm only at the
+> older 0.1.0, and the Flutter, Swift and Kotlin SDKs are **not published yet**.
 
 ```ts
 import { Mozia } from '@mozia/js';
