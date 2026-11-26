@@ -47,7 +47,7 @@ PHP 8.2+ with **PostgreSQL 16**; MySQL, MariaDB and SQLite are not supported in 
 
 ## Get started
 
-Follow the [Quick Start](https://github.com/Mozia-Platform/mozia-core/blob/main/docs-site/guide/quick-start.md)
+Follow the [Quick Start](https://github.com/Mozia-Platform/mozia-docs/blob/main/docs/guide/quick-start.md)
 to run Core with Docker, create an app and make your first request. Then, from JavaScript:
 
 ```ts
@@ -64,9 +64,9 @@ const { data: records } = await mozia.records.query(appId, collectionId, { limit
 
 ## Documentation
 
-The [documentation](https://github.com/Mozia-Platform/mozia-core/tree/main/docs-site) lives
-in the Core repository: concepts, the API reference, SDK guides, deployment, operations and
-[supported features](https://github.com/Mozia-Platform/mozia-core/blob/main/docs-site/guide/features.md).
+The [documentation](https://github.com/Mozia-Platform/mozia-docs) lives in its own repository:
+concepts, the API reference, SDK and CLI guides, deployment, operations and
+[supported features](https://github.com/Mozia-Platform/mozia-docs/blob/main/docs/guide/features.md).
 
 ## Community
 
