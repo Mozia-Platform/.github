@@ -26,7 +26,7 @@ and runs on infrastructure you choose, so the backend, the data and the hosting 
 | **[Mozia Core](https://github.com/Mozia-Platform/mozia-core)** | The self-hosted backend: REST API, Dashboard, realtime | [Release 1.1.0](https://github.com/Mozia-Platform/mozia-core/releases/tag/v1.1.0) · free, Apache-2.0 |
 | **[JavaScript SDK](https://github.com/Mozia-Platform/mozia-js)** | Client for browsers, Node.js and React Native | `npm install @mozia/js` (0.3.0) |
 | **[React Native SDK](https://github.com/Mozia-Platform/mozia-react-native)** | Provider and hooks on top of the JavaScript SDK | `npm install @mozia/react-native` (0.2.0) |
-| **[Mozia CLI](https://github.com/Mozia-Platform/mozia-cli)** | Apps, keys and collections from the terminal | 0.2.0 coming to npm; build from source meanwhile |
+| **[Mozia CLI](https://github.com/Mozia-Platform/mozia-cli)** | Apps, keys and collections from the terminal | `npm install -g mozia-cli` (0.2.0) |
 | **Mozia Cloud** | Mozia, hosted for you | Coming soon |
 
 The Flutter (`mozia-flutter`), Swift (iOS/macOS) and Kotlin (Android) SDKs are in
