@@ -28,7 +28,8 @@ and runs on infrastructure you choose, so the backend, the data and the hosting 
 ## Products
 
 **Mozia Platform 1.0.0** is the first public release: Mozia Core 1.1.0, the CLI 0.2.0,
-`@mozia/js` 0.3.0 and `@mozia/react-native` 0.2.0. Each component keeps its own version; see
+`@mozia/js` 0.3.0, `@mozia/react-native` 0.2.0 and the Flutter, iOS and Android SDKs 1.0.0.
+Each component keeps its own version; see
 [Platform releases](https://mozia.zossia.com/docs/guide/compatibility#mozia-platform-releases).
 
 | | What it is | Get it |
@@ -37,11 +38,13 @@ and runs on infrastructure you choose, so the backend, the data and the hosting 
 | **[JavaScript SDK](https://github.com/Mozia-Platform/mozia-js)** | Client for browsers, Node.js and React Native | `npm install @mozia/js` (0.3.0) |
 | **[React Native SDK](https://github.com/Mozia-Platform/mozia-react-native)** | Provider and hooks on top of the JavaScript SDK | `npm install @mozia/react-native` (0.2.0) |
 | **[Mozia CLI](https://github.com/Mozia-Platform/mozia-cli)** | Apps, keys and collections from the terminal | `npm install -g mozia-cli` (0.2.0) |
+| **[Flutter SDK](https://github.com/Mozia-Platform/mozia-flutter)** | Pure-Dart client for Flutter and Dart apps | `flutter pub add mozia_flutter` ([1.0.0 on pub.dev](https://pub.dev/packages/mozia_flutter)) |
+| **[iOS SDK](https://github.com/Mozia-Platform/mozia-ios)** | Swift package for iOS and macOS | Swift Package Manager, `from: "1.0.0"` |
+| **[Android SDK](https://github.com/Mozia-Platform/mozia-android)** | Kotlin client for Android | `io.github.mozia-platform:mozia-android:1.0.0` ([Maven Central](https://central.sonatype.com/artifact/io.github.mozia-platform/mozia-android)) |
 | **[Documentation](https://mozia.zossia.com/docs/)** | Guides, API, SDK and CLI reference | [mozia.zossia.com/docs](https://mozia.zossia.com/docs/) · source in [mozia-docs](https://github.com/Mozia-Platform/mozia-docs) |
 | **Mozia Cloud** | Mozia, hosted for you | Coming soon |
 
-The Flutter (`mozia-flutter`), Swift (iOS/macOS) and Kotlin (Android) SDKs are in
-development and not published yet. Any HTTP client can use the REST API today.
+Any HTTP client can use the REST API too.
 
 ## What Mozia Core includes
 

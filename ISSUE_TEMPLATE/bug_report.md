@@ -37,7 +37,7 @@ If applicable, add screenshots or log output to help explain your problem.
 | Node.js | e.g. 20.x |
 | PHP | e.g. 8.2 |
 | Mozia Core version | e.g. 1.0.0, or a commit SHA |
-| SDK | e.g. @mozia/js 0.3.0, mozia_flutter 0.2.0, or none (REST) |
+| SDK | e.g. @mozia/js 0.3.0, mozia_flutter 1.0.0, or none (REST) |
 | Database | e.g. PostgreSQL 16 (the supported engine) |
 
 ## Additional Context
