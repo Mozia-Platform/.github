@@ -27,6 +27,10 @@ and runs on infrastructure you choose, so the backend, the data and the hosting 
 
 ## Products
 
+**Mozia Platform 1.0.0** is the first public release: Mozia Core 1.1.0, the CLI 0.2.0,
+`@mozia/js` 0.3.0 and `@mozia/react-native` 0.2.0. Each component keeps its own version; see
+[Platform releases](https://mozia.zossia.com/docs/guide/compatibility#mozia-platform-releases).
+
 | | What it is | Get it |
 |---|---|---|
 | **[Mozia Core](https://github.com/Mozia-Platform/mozia-core)** | The self-hosted backend: REST API, Dashboard, realtime | [Release 1.1.0](https://github.com/Mozia-Platform/mozia-core/releases/tag/v1.1.0) · free, Apache-2.0 |
