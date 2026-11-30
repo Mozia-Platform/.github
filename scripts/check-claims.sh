@@ -38,6 +38,7 @@ forbid 'MIT licence (the project is Apache-2.0)'                          '(^|[^
 forbid 'invented metric'                                                  '1\.2k'
 forbid 'push or cloud functions sold as a feature'                        'FCM|APNS|beforeSave'
 forbid 'hosted tier'                                                      '[Ff]ree (cloud )?tier|requests/month'
+forbid 'native SDKs described as unpublished (1.0.0 is published)'        'development and not published|mozia_flutter 0\.2\.0|io\.mozia:mozia-android'
 
 require 'Flutter SDK in the profile ecosystem'          'mozia-flutter'   profile/README.md
 require 'Flutter SDK in the feature template'           'mozia_flutter'   ISSUE_TEMPLATE/feature_request.md

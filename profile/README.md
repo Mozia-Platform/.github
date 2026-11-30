@@ -27,17 +27,29 @@ and runs on infrastructure you choose, so the backend, the data and the hosting 
 
 ## Products
 
+**Mozia Core 1.2.0** is the current release (tag `v1.2.0`). It ships with a refreshed SDK
+set, published on its registries: `@mozia/js` 0.4.0, `@mozia/react-native` 0.3.0,
+`mozia_flutter` 1.1.0, the iOS and Android SDKs 1.1.0, and the CLI 0.2.0 (unchanged). Each
+component keeps its own version; see
+[Platform releases](https://mozia.zossia.com/docs/guide/compatibility#mozia-platform-releases).
+The source repositories open at public launch.
+
 | | What it is | Get it |
 |---|---|---|
-| **[Mozia Core](https://github.com/Mozia-Platform/mozia-core)** | The self-hosted backend: REST API, Dashboard, realtime | [Release 1.1.0](https://github.com/Mozia-Platform/mozia-core/releases/tag/v1.1.0) · free, Apache-2.0 |
-| **[JavaScript SDK](https://github.com/Mozia-Platform/mozia-js)** | Client for browsers, Node.js and React Native | `npm install @mozia/js` (0.3.0) |
-| **[React Native SDK](https://github.com/Mozia-Platform/mozia-react-native)** | Provider and hooks on top of the JavaScript SDK | `npm install @mozia/react-native` (0.2.0) |
-| **[Mozia CLI](https://github.com/Mozia-Platform/mozia-cli)** | Apps, keys and collections from the terminal | `npm install -g mozia-cli` (0.2.0) |
+| **[Mozia Core](https://github.com/Mozia-Platform/mozia-core)** | The self-hosted backend: REST API, Dashboard, realtime | 1.2.0 · free, Apache-2.0 |
+| **[JavaScript SDK](https://github.com/Mozia-Platform/mozia-js)** | Client for browsers, Node.js and React Native | `npm install @mozia/js` (0.4.0) · on npm |
+| **[React Native SDK](https://github.com/Mozia-Platform/mozia-react-native)** | Provider and hooks on top of the JavaScript SDK | `npm install @mozia/react-native` (0.3.0) · on npm |
+| **[Mozia CLI](https://github.com/Mozia-Platform/mozia-cli)** | Apps, keys and collections from the terminal | `npm install -g mozia-cli` (0.2.0) · on npm |
+| **[Flutter SDK](https://github.com/Mozia-Platform/mozia-flutter)** | Pure-Dart client for Flutter and Dart apps | `flutter pub add mozia_flutter` (1.1.0) · on pub.dev |
+| **[iOS SDK](https://github.com/Mozia-Platform/mozia-ios)** | Swift package for iOS and macOS | Swift Package Manager, `from: "1.1.0"` |
+| **[Android SDK](https://github.com/Mozia-Platform/mozia-android)** | Kotlin client for Android | `io.github.mozia-platform:mozia-android:1.1.0` · on Maven Central |
 | **[Documentation](https://mozia.zossia.com/docs/)** | Guides, API, SDK and CLI reference | [mozia.zossia.com/docs](https://mozia.zossia.com/docs/) · source in [mozia-docs](https://github.com/Mozia-Platform/mozia-docs) |
 | **Mozia Cloud** | Mozia, hosted for you | Coming soon |
 
-The Flutter (`mozia-flutter`), Swift (iOS/macOS) and Kotlin (Android) SDKs are in
-development and not published yet. Any HTTP client can use the REST API today.
+Any HTTP client can use the REST API too.
+
+> **Android compatibility note:** Android 1.1.0 fixes the record-receipt `NullPointerException`.
+> It is a source-compatible update; re-resolve dependencies and rebuild to pick it up.
 
 ## What Mozia Core includes
 
@@ -50,7 +62,8 @@ development and not published yet. Any HTTP client can use the REST API today.
 - **Dashboard**, opt-in DevTools, and backup and restore for your own server
 
 Push notifications, Cloud Code and payments are not available in Core. Core runs on
-PHP 8.2+ with **PostgreSQL 16**; MySQL, MariaDB and SQLite are not supported in production.
+PHP 8.2 and 8.4 with **PostgreSQL 16**. Core 1.2.0 also adds support for **MySQL 8.4** and
+**MariaDB 10.11 and 11.4** (fresh-install only); SQLite is not supported in production.
 
 ## Get started
 
