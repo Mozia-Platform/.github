@@ -1,7 +1,7 @@
 name: Bug report
 description: Something in Mozia doesn't work the way the documentation says it should.
 title: "[Bug]: "
-labels: ["bug", "needs-triage"]
+labels: ["bug"]
 body:
   - type: markdown
     attributes:
