@@ -46,7 +46,7 @@ forbid 'invented metric'                                                  '1\.2k
 forbid 'push or cloud functions sold as a feature'                        'FCM|APNS|beforeSave'
 forbid 'hosted tier'                                                      '[Ff]ree (cloud )?tier|requests/month'
 forbid 'promised response time or service level (support is best-effort)'  'within [0-9]+ (hours?|days?|business)|[0-9]+ ?h(ours?)? (response|SLA)'
-forbid 'paid support or sponsor perks that do not exist'                   '(priority|premium|paid) support (plan|tier|for sponsors)'
+forbid 'paid support or sponsor perks that do not exist'                   '(priority|premium) support (for|included|plan|tier|with)|paid support (tier|for sponsors)'
 forbid 'native SDKs described as unpublished (1.0.0 is published)'        'development and not published|mozia_flutter 0\.2\.0|io\.mozia:mozia-android'
 
 require 'Flutter SDK in the profile ecosystem'          'mozia-flutter'   profile/README.md
