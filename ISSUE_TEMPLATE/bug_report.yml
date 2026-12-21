@@ -1,0 +1,74 @@
+name: Bug report
+description: Something in Mozia doesn't work the way the documentation says it should.
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Please search existing issues first.
+        **Security problems must not be reported here.** Follow the [security policy](https://github.com/Mozia-Platform/.github/blob/main/SECURITY.md) and report them privately.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      description: Which part of Mozia is affected?
+      options:
+        - Mozia Core (server, REST API, Dashboard)
+        - JavaScript SDK (@mozia/js)
+        - React Native SDK (@mozia/react-native)
+        - Flutter SDK (mozia_flutter)
+        - iOS SDK (mozia-ios)
+        - Android SDK (mozia-android)
+        - CLI (mozia-cli)
+        - Documentation (mozia-docs)
+        - Examples (mozia-examples)
+        - Website
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The release you are running, for example Core 1.7.1 or @mozia/js 0.9.0. A commit SHA is fine too.
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: The smallest set of steps that shows the problem.
+      placeholder: |
+        1. Create an app and a collection with ...
+        2. Call ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or error output
+      description: Remove keys, tokens, passwords and personal data before pasting.
+      render: text
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, PHP version and database engine and version (PostgreSQL 16, MySQL 8.4 or MariaDB 10.11/11.4), or the platform your SDK runs on.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched existing issues and this is not a duplicate.
+          required: true
+        - label: This is not a security vulnerability.
+          required: true

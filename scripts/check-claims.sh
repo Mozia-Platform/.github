@@ -9,8 +9,15 @@ set -euo pipefail
 root="${1:-$(cd "$(dirname "$0")/.." && pwd)}"
 cd "$root"
 
-targets=(profile/README.md CODE_OF_CONDUCT.md PULL_REQUEST_TEMPLATE.md ISSUE_TEMPLATE)
-fail=0
+# A FUNDING.yml shows a Sponsor button on every repository. It may only exist once the
+# owner has a verified, active sponsorship account; until then it stays out of this repo.
+if [[ -e FUNDING.yml || -e .github/FUNDING.yml ]] && [[ "${MOZIA_FUNDING_VERIFIED:-}" != "1" ]]; then
+  echo "UNVERIFIED FUNDING: FUNDING.yml present without MOZIA_FUNDING_VERIFIED=1"
+  fail_funding=1
+fi
+
+targets=(profile/README.md CODE_OF_CONDUCT.md PULL_REQUEST_TEMPLATE.md ISSUE_TEMPLATE SUPPORT.md CONTRIBUTING.md SECURITY.md)
+fail=${fail_funding:-0}
 
 forbid() {
   local label="$1" pattern="$2"
@@ -38,10 +45,14 @@ forbid 'MIT licence (the project is Apache-2.0)'                          '(^|[^
 forbid 'invented metric'                                                  '1\.2k'
 forbid 'push or cloud functions sold as a feature'                        'FCM|APNS|beforeSave'
 forbid 'hosted tier'                                                      '[Ff]ree (cloud )?tier|requests/month'
+forbid 'promised response time or service level (support is best-effort)'  'within [0-9]+ (hours?|days?|business)|[0-9]+ ?h(ours?)? (response|SLA)'
+forbid 'paid support or sponsor perks that do not exist'                   '(priority|premium|paid) support (plan|tier|for sponsors)'
 forbid 'native SDKs described as unpublished (1.0.0 is published)'        'development and not published|mozia_flutter 0\.2\.0|io\.mozia:mozia-android'
 
 require 'Flutter SDK in the profile ecosystem'          'mozia-flutter'   profile/README.md
-require 'Flutter SDK in the feature template'           'mozia_flutter'   ISSUE_TEMPLATE/feature_request.md
+require 'Flutter SDK in the feature template'           'mozia_flutter'   ISSUE_TEMPLATE/feature_request.yml
+require 'security reports routed away from public issues' 'SECURITY.md'   ISSUE_TEMPLATE/config.yml
+require 'support is stated as best-effort'              'best-effort'     SUPPORT.md
 require 'PostgreSQL 16 named as the supported engine'   'PostgreSQL 16'   profile/README.md
 require 'Code of Conduct reporting contact'             '[A-Za-z0-9._-]+@[A-Za-z0-9.-]+\.[a-z]+' CODE_OF_CONDUCT.md
 

@@ -93,12 +93,13 @@ CLI guides, deployment, operations and
 
 ## Community
 
+- [Getting help](https://github.com/Mozia-Platform/.github/blob/main/SUPPORT.md): documentation, issues and what support is available
 - [Contributing](https://github.com/Mozia-Platform/mozia-core/blob/main/CONTRIBUTING.md)
 - [Security policy](https://github.com/Mozia-Platform/mozia-core/blob/main/SECURITY.md): report vulnerabilities privately, not in issues
 - [Code of Conduct](https://github.com/Mozia-Platform/.github/blob/main/CODE_OF_CONDUCT.md)
-- [Sponsor Mozia](https://mozia.zossia.com/sponsor/)
-- [Report a bug](https://github.com/Mozia-Platform/mozia-core/issues/new?template=bug_report.md) ·
-  [Request a feature](https://github.com/Mozia-Platform/mozia-core/issues/new?template=feature_request.md)
+- [Roadmap](https://mozia.zossia.com/roadmap/) · [Community](https://mozia.zossia.com/community/) · [Sponsor Mozia](https://mozia.zossia.com/sponsor/)
+- [Report a bug](https://github.com/Mozia-Platform/mozia-core/issues/new?template=bug_report.yml) ·
+  [Request a feature](https://github.com/Mozia-Platform/mozia-core/issues/new?template=feature_request.yml)
 
 ## License
 

@@ -1,0 +1,50 @@
+name: Feature request
+description: Suggest an improvement or a new capability for Mozia.
+title: "[Feature]: "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Mozia Core is in a feature freeze after 1.7.1: the focus is stability, documentation and moving BETA features toward Stable. Requests are still welcome and are read when the roadmap is planned. Opening a request doesn't commit anyone to building it.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Mozia Core (server, REST API, Dashboard)
+        - JavaScript SDK (@mozia/js)
+        - React Native SDK (@mozia/react-native)
+        - Flutter SDK (mozia_flutter)
+        - iOS SDK (mozia-ios)
+        - Android SDK (mozia-android)
+        - CLI (mozia-cli)
+        - Documentation (mozia-docs)
+        - Examples (mozia-examples)
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What are you trying to do, and what gets in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: What you would like to happen. Optional if you're not sure.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and workarounds
+      description: Anything you tried instead, and how well it worked.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched existing issues and the documentation.
+          required: true
