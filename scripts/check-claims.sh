@@ -16,7 +16,7 @@ if [[ -e FUNDING.yml || -e .github/FUNDING.yml ]] && [[ "${MOZIA_FUNDING_VERIFIE
   fail_funding=1
 fi
 
-targets=(profile/README.md CODE_OF_CONDUCT.md PULL_REQUEST_TEMPLATE.md ISSUE_TEMPLATE SUPPORT.md CONTRIBUTING.md SECURITY.md)
+targets=(profile/README.md CODE_OF_CONDUCT.md PULL_REQUEST_TEMPLATE.md .github/ISSUE_TEMPLATE SUPPORT.md CONTRIBUTING.md SECURITY.md)
 fail=${fail_funding:-0}
 
 forbid() {
@@ -50,8 +50,8 @@ forbid 'paid support or sponsor perks that do not exist'                   '(pri
 forbid 'native SDKs described as unpublished (1.0.0 is published)'        'development and not published|mozia_flutter 0\.2\.0|io\.mozia:mozia-android'
 
 require 'Flutter SDK in the profile ecosystem'          'mozia-flutter'   profile/README.md
-require 'Flutter SDK in the feature template'           'mozia_flutter'   ISSUE_TEMPLATE/feature_request.yml
-require 'security reports routed away from public issues' 'SECURITY.md'   ISSUE_TEMPLATE/config.yml
+require 'Flutter SDK in the feature template'           'mozia_flutter'   .github/ISSUE_TEMPLATE/feature_request.yml
+require 'security reports routed away from public issues' 'SECURITY.md'   .github/ISSUE_TEMPLATE/config.yml
 require 'support is stated as best-effort'              'best-effort'     SUPPORT.md
 require 'PostgreSQL 16 named as the supported engine'   'PostgreSQL 16'   profile/README.md
 require 'Code of Conduct reporting contact'             '[A-Za-z0-9._-]+@[A-Za-z0-9.-]+\.[a-z]+' CODE_OF_CONDUCT.md
