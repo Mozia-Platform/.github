@@ -1,0 +1,16 @@
+title: "[Show and tell]: "
+labels: ["show-and-tell"]
+body:
+  - type: textarea
+    id: project
+    attributes:
+      label: What you built
+      description: What it does, which Mozia features and SDKs it uses, and a link if it is public.
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Sharing
+      options:
+        - label: Mozia may mention this project, with a link, in its announcements or on its website.

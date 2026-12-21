@@ -1,0 +1,18 @@
+title: "[Idea]: "
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are read when the roadmap is planned. Mozia Core is in a feature freeze after 1.7.1, so new capabilities are discussed here before anything is scheduled. See the [roadmap](https://mozia.zossia.com/roadmap/).
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What would this make possible, and for whom?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea

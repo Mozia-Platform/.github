@@ -1,0 +1,19 @@
+title: "[Q&A]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Answers come from the community and the maintainer on a best-effort basis. Check the [documentation](https://mozia.zossia.com/docs/) first. Never post keys, tokens or security problems here; see the [security policy](https://github.com/Mozia-Platform/.github/blob/main/SECURITY.md).
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: For example Core 1.7.1 or @mozia/js 0.9.0.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What you are trying to do and what you have tried so far.
+    validations:
+      required: true

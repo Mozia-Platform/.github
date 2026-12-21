@@ -10,6 +10,7 @@ guaranteed response time. Sponsoring Mozia doesn't change that.
 |---|---|
 | Learn how something works | The [documentation](https://mozia.zossia.com/docs/), starting with the [Quick Start](https://mozia.zossia.com/docs/guide/quick-start) |
 | Check what a release includes | [Supported features](https://mozia.zossia.com/docs/guide/features) and [Platform releases](https://mozia.zossia.com/docs/guide/compatibility#mozia-platform-releases) |
+| Ask a question or share an idea | [GitHub Discussions](https://github.com/orgs/Mozia-Platform/discussions) |
 | Report a bug | An issue in the affected repository, using the bug report form |
 | Suggest a feature | An issue in the affected repository, using the feature request form |
 | Report a security vulnerability | Privately, as described in the [security policy](SECURITY.md). Never in a public issue |
